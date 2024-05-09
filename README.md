@@ -1,34 +1,11 @@
-# React Zoom Clone
+# Zoom Clone example
 
-This React/Node.js codebase implements Zoom's core features using the SignalWire Video SDK and the SignalWire Video REST API.
+This example uses the components from
+[@signalwire-community/react](https://github.com/signalwire-community/react/)
+to create a zoom-like app.
 
-## Running the app
+📖 [Read the full guide](https://developer.signalwire.com/guides/video/zoom-clone)
 
-First create a new `.env` file in the format below:
+## Usage
 
-```
-PROJECT_ID=<Your SignalWire Project ID here>
-API_TOKEN=<Your API token here>
-SPACE_URL=<Your SignalWire Username here>.signalwire.com
-```
-
-To start both the frontend and the backend at once:
-
-```
-yarn install
-yarn dev
-```
-
-## Running the app via CodeSandbox
-
-Live version of this application is up at CodeSandbox. So feel free to visit if you would like to browse this code and make changes from the comfort of your own browser.
-
-Backend: [codesandbox.io/s/zoom-clone-backend-07t4x](https://codesandbox.io/s/zoom-clone-backend-07t4x)
-
-Frontend: [codesandbox.io/s/zoom-clone-frontend-omfsp](https://codesandbox.io/s/zoom-clone-frontend-omfsp)
-
-- Note: The codesandbox versions differ slightly from the GitHub version because of the way they are deployed.
-
-## I want to learn how to do this
-
-The step by step guide for this application is available here: [Making a Zoom Clone with SignalWire Video API](https://developer.signalwire.com/apis/docs/making-a-zoom-clone-with-signalwire-video-apis).
+In the root of the project directory, run `yarn install` to install the dependencies, then `yarn dev` to start the application. [Please read the guide for more details.](https://developer.signalwire.com/guides/video/zoom-clone)
